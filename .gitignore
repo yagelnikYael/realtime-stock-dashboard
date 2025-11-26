@@ -1,0 +1,12 @@
+# Dependency directories (e.g., for Node.js projects)
+node_modules/
+
+# Logs and build artifacts
+build/
+dist/
+.env
+
+# Operating System files
+.DS_Store
+
+# Specific to your project structure (if applicable, add more specific ignores here)

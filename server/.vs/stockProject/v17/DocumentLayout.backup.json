@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u05D9\u05D2\u05DC\u05E0\u05D9\u05E7\\Desktop\\\u05D9\u0027\u0027\u05D3\\Angular\\PROJECT\\server\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CD6B1E-F0A8-4720-B9E6-8BECA5A8E91E}|stockProject\\stockProject.csproj|c:\\users\\\u05D9\u05D2\u05DC\u05E0\u05D9\u05E7\\desktop\\\u05D9\u0027\u0027\u05D3\\angular\\project\\server\\stockproject\\services\\stockservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0CD6B1E-F0A8-4720-B9E6-8BECA5A8E91E}|stockProject\\stockProject.csproj|solutionrelative:stockproject\\services\\stockservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CD6B1E-F0A8-4720-B9E6-8BECA5A8E91E}|stockProject\\stockProject.csproj|c:\\users\\\u05D9\u05D2\u05DC\u05E0\u05D9\u05E7\\desktop\\\u05D9\u0027\u0027\u05D3\\angular\\project\\server\\stockproject\\controllers\\stockscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0CD6B1E-F0A8-4720-B9E6-8BECA5A8E91E}|stockProject\\stockProject.csproj|solutionrelative:stockproject\\controllers\\stockscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0CD6B1E-F0A8-4720-B9E6-8BECA5A8E91E}|stockProject\\stockProject.csproj|c:\\users\\\u05D9\u05D2\u05DC\u05E0\u05D9\u05E7\\desktop\\\u05D9\u0027\u0027\u05D3\\angular\\project\\server\\stockproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0CD6B1E-F0A8-4720-B9E6-8BECA5A8E91E}|stockProject\\stockProject.csproj|solutionrelative:stockproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D9\u05D2\u05DC\u05E0\u05D9\u05E7\\Desktop\\\u05D9\u0027\u0027\u05D3\\Angular\\PROJECT\\server\\stockProject\\Program.cs",
+              "RelativeDocumentMoniker": "stockProject\\Program.cs",
+              "ToolTip": "C:\\Users\\\u05D9\u05D2\u05DC\u05E0\u05D9\u05E7\\Desktop\\\u05D9\u0027\u0027\u05D3\\Angular\\PROJECT\\server\\stockProject\\Program.cs",
+              "RelativeToolTip": "stockProject\\Program.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAqwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T17:09:47.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StockService.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D9\u05D2\u05DC\u05E0\u05D9\u05E7\\Desktop\\\u05D9\u0027\u0027\u05D3\\Angular\\PROJECT\\server\\stockProject\\Services\\StockService.cs",
+              "RelativeDocumentMoniker": "stockProject\\Services\\StockService.cs",
+              "ToolTip": "C:\\Users\\\u05D9\u05D2\u05DC\u05E0\u05D9\u05E7\\Desktop\\\u05D9\u0027\u0027\u05D3\\Angular\\PROJECT\\server\\stockProject\\Services\\StockService.cs",
+              "RelativeToolTip": "stockProject\\Services\\StockService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T16:39:44.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StocksController.cs",
+              "DocumentMoniker": "C:\\Users\\\u05D9\u05D2\u05DC\u05E0\u05D9\u05E7\\Desktop\\\u05D9\u0027\u0027\u05D3\\Angular\\PROJECT\\server\\stockProject\\Controllers\\StocksController.cs",
+              "RelativeDocumentMoniker": "stockProject\\Controllers\\StocksController.cs",
+              "ToolTip": "C:\\Users\\\u05D9\u05D2\u05DC\u05E0\u05D9\u05E7\\Desktop\\\u05D9\u0027\u0027\u05D3\\Angular\\PROJECT\\server\\stockProject\\Controllers\\StocksController.cs",
+              "RelativeToolTip": "stockProject\\Controllers\\StocksController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAABcAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T16:38:22.748Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
